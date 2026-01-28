@@ -1,4 +1,9 @@
 from fastapi import FastAPI
+from app.db import engine
+from app import models
+
+# Create all tables
+models.Base.metadata.create_all(bind=engine)
 
 app = FastAPI(
     title="Study Tracker API",
