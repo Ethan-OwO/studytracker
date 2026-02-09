@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "Bash(python -m pytest:*)",
+      "Bash(./venv/Scripts/python.exe -m pytest tests/ -v)",
+      "Bash(timeout:*)",
+      "Bash(exit 0)",
+      "Bash(dir:*)",
+      "Bash(gh auth:*)",
+      "Bash(where:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nAdd Pydantic schemas, CRUD operations, and API tests\n\n- Add Pydantic schemas for request/response validation\n- Implement CRUD operations for courses, tasks, and notes\n- Update routers with full endpoint implementations\n- Add comprehensive API tests\n- Update README with API documentation\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(git remote add:*)",
+      "Bash(git push:*)"
+    ]
+  }
+}
